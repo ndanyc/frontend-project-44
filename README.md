@@ -7,4 +7,4 @@
 
 <h2> Example. Test brain-even game</h2>
 
-[![asciicast](https://asciinema.org/a/f8HuogNHUPPFKCBm.svg)](https://asciinema.org/a/f8HuogNHUPPFKCBm)
+[![asciicast](https://asciinema.org/a/863549.svg)](https://asciinema.org/a/863549)
